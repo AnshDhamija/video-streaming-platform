@@ -1,0 +1,20 @@
+/* Shared design system and route-specific styles live in public/site/styles. */
+@import url('/site/styles/style.css');
+@import url('/site/styles/auth.css');
+@import url('/site/styles/feedback.css');
+@import url('/site/styles/settings.css');
+@import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css');
+
+/* Small styles for the React shell and the route fallback page. */
+.react-navbar-slot,
+.react-navbar-mount { display: contents; }
+
+.react-error {
+  min-height: 100vh;
+  display: grid;
+  place-content: center;
+  text-align: center;
+  color: #fff;
+}
+
+.react-error a { color: #bd9cff; }
