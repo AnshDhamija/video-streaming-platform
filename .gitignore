@@ -1,0 +1,4 @@
+# Installed packages and generated production output can be rebuilt locally.
+node_modules/
+dist/
+*.log
