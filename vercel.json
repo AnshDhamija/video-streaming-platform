@@ -1,12 +1,7 @@
 {
-  "functions": {
-    "api/*.js": {
-      "includeFiles": "public/site/scripts/data.js"
-    }
-  },
   "rewrites": [
     {
-      "source": "/:path((?!api/).*)",
+      "source": "/(.*)",
       "destination": "/index.html"
     }
   ]
